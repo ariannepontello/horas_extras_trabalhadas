@@ -1,0 +1,11 @@
+carga = int(input("Digite a quantidade de horas trabalhadas por semana: "))
+valor = float(input("Digite o valor da hora trabalhada: "))
+
+if carga > 44:
+    excedente = carga - 44
+    extra = valor + (valor * 0.5)
+    pagamento = excedente * extra 
+    print (f"Você deverá receber R$ {pagamento:.2f} além de seu salário")
+
+else:
+    print ("A jornada foi cumprida corretamente.")
